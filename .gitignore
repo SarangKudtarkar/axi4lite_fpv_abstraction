@@ -1,0 +1,24 @@
+# JasperGold projects, databases, logs
+jgproject/
+jgproject*/
+jgsession*/
+build/
+obj_dir/
+*.jdb
+*.fpvdb
+*.log
+*.jou
+*.key
+# waveforms
+*.vcd
+*.fsdb
+*.shm/
+*.trn
+*.dsn
+# editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+.DS_Store
