@@ -87,3 +87,9 @@ proc fpv_judge {run {cex {}} {unreachable {}} {only 0}} {
   puts "FPV_JUDGE $run : $verdict ([llength $bad] mismatches against expected results)"
   return $verdict
 }
+
+# Leave the tool only for top-level batch runs started by the Makefile.
+proc fpv_exit {} {
+  global env
+  if {![info exists ::FPV_NESTED] && [info exists env(JG_BATCH)]} { exit -force }
+}
