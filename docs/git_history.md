@@ -38,3 +38,28 @@ git switch main                                                # revert the demo
 git restore --source=main -- properties jaspergold             # discard local experiments
 ```
 Commits record development steps only. They are not evidence that any proof ran or passed.
+
+## Commit hashes recorded during this generation (stages 1-19)
+
+```
+01 eee784d chore: initialize AXI4-Lite FPV repository
+02 6f8cc78 feat: add synthesizable AXI4-Lite slave RTL
+03 bc1ca00 feat: add AXI4-Lite protocol assertions
+04 ba6eab7 feat: add COI reduction demonstration
+05 56c6dcb feat: add cutpoint abstraction demonstration
+06 e8acc1c feat: add black-box abstraction demonstration
+07 3152a4a feat: add memory abstraction demonstration
+08 edf0200 feat: add data abstraction demonstration
+09 7c9822a feat: add FSM abstraction demonstration
+10 12f7ad3 feat: add environment abstraction demonstration
+11 3940d81 feat: add transaction-level abstraction demonstration
+12 a27c065 feat: add counter-based forward progress verification
+13 171e1ad feat: add spurious counterexample detection and refinement
+14 a12ae01 feat: add symbolic data integrity verification
+15 c5961fa test: add AXI4-Lite bug injection scenarios
+16 35ef9b3 feat: add JasperGold formal execution scripts
+17 71b46e0 feat: add formal coverage and vacuity checks
+18 a4cf57c docs: add comprehensive FPV abstraction training guide
+19 ab36126 build: add Makefile and repository execution workflow
+```
+The hash of commit 20 cannot be contained in itself; see `git log -1`.
